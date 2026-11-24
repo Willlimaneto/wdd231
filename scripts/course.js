@@ -82,6 +82,10 @@ const courses = [
 const list = document.querySelector('#course-list');
 const creditsText = document.querySelector('#credits');
 const buttons = document.querySelectorAll('.filters button');
+const courseDetailsModal = document.querySelector('#course-details-modal');
+const closeModal = document.querySelector('#closeModal');
+
+
 
 function displayCourses(items) {
     list.innerHTML = '';
@@ -93,6 +97,9 @@ function displayCourses(items) {
         card.textContent = `${course.completed ? '✓ ' : ''}${course.subject} ${course.number}`;
         card.title = course.title;
         list.appendChild(card);
+        card.addEventListener('click', () => {
+        displayCourseDetails(course);
+});
     });
 
     const total = items.reduce((sum, course) => sum + course.credits, 0);
@@ -110,10 +117,30 @@ buttons.forEach(button => {
         button.classList.add('active');
         displayCourses(result);
     });
+
 });
 
 document.querySelectorAll('.filters button').forEach(b => {
   b.setAttribute('aria-pressed', b.classList.contains('active'));
 });
+
+function displayCourseDetails(course) {
+  const content = document.querySelector("#course-details-content");
+
+  content.innerHTML = `
+    <h2 class="modal-title">${course.subject} ${course.number}</h2>
+    <p class="title"><strong>${course.title}</strong></p>
+    <p>${course.description}</p>
+    <p><strong>Credits:</strong> ${course.credits}</p>
+    <p><strong>Certificate:</strong> ${course.certificate}</p>
+    <p><strong>Technology:</strong> ${course.technology.join(", ")}</p>
+  `;
+
+  courseDetailsModal.showModal();
+}
+
+closeModal.addEventListener("click", () => {
+    courseDetailsModal.close();
+})
 
 displayCourses(courses);
