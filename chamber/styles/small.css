@@ -317,3 +317,124 @@ footer p {
 .level {
     font-weight: bold;
 }
+
+.member-form label {
+    display: block;
+    margin-bottom: 1.25rem; 
+    font-weight: bold;
+}
+
+.member-form input:not([type="submit"]),
+.member-form select,
+.member-form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.membership-levels-cards {
+    margin-top: 2rem;
+}
+
+.level-card {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    animation: slide-in 0.6s ease-out backwards;
+}
+
+.level-card h3 {
+    margin: 0 0 0.75rem;
+}
+
+.level-card button {
+    padding: 0.5rem 1.5rem;
+    background: var(--gold);
+    color: var(--navy);
+    border: 2px solid var(--gold);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.level-card button:hover,
+.level-card button:focus-visible {
+    background: var(--cream);
+}
+
+.level-card:nth-of-type(2) { animation-delay: 0.2s; }
+.level-card:nth-of-type(3) { animation-delay: 0.4s; }
+.level-card:nth-of-type(4) { animation-delay: 0.6s; }
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+dialog {
+    width: 90%;
+    max-width: 400px;
+    padding: 0;
+    border: 3px solid var(--navy);
+    border-radius: 8px;
+    color: var(--navy);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: var(--gold);
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.close-modal {
+    padding: 0.25rem 0.75rem;
+    background: transparent;
+    border: 2px solid var(--navy);
+    color: var(--navy);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-body {
+    padding: 1rem;
+}
+
+.thank-you {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--navy);
+    border-radius: 8px;
+}
+
+.application-info dt {
+    margin-top: 0.75rem;
+    font-weight: bold;
+}
+
+.application-info dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}

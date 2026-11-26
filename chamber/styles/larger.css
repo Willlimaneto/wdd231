@@ -53,4 +53,16 @@
     align-items: center;
     padding: 1rem 3rem;
   }
+
+  .join-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.membership-levels-cards {
+    margin-top: 0;
+}
+
 }

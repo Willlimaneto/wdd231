@@ -94,5 +94,10 @@ function displaySpotlights(members) {
   });
 }
 
-getWeather();
-getSpotlights();
+if (weatherBox) {
+    getWeather();
+}
+
+if (spotlightBox) {
+    getSpotlights();
+}
