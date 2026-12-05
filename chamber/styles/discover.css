@@ -1,0 +1,115 @@
+.visit-message {
+    padding: 0.75rem 1rem;
+    background: var(--gold);
+    border: 2px solid var(--navy);
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.discover-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+}
+
+.place-card:nth-child(1) { grid-area: card1; }
+.place-card:nth-child(2) { grid-area: card2; }
+.place-card:nth-child(3) { grid-area: card3; }
+.place-card:nth-child(4) { grid-area: card4; }
+.place-card:nth-child(5) { grid-area: card5; }
+.place-card:nth-child(6) { grid-area: card6; }
+.place-card:nth-child(7) { grid-area: card7; }
+.place-card:nth-child(8) { grid-area: card8; }
+
+.place-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--navy);
+    border-radius: 8px;
+}
+
+.place-card h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.place-card figure {
+    margin: 0;
+    overflow: hidden;
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.place-card address {
+    font-style: normal;
+    font-weight: bold;
+}
+
+.place-card p {
+    margin: 0;
+    flex: 1;
+}
+
+.place-card button {
+    align-self: flex-start;
+    padding: 0.5rem 1.5rem;
+    background: var(--navy);
+    color: var(--cream);
+    border: 2px solid var(--navy);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.place-card button:hover,
+.place-card button:focus-visible {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+
+@media (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "card1 card2"
+            "card3 card3"
+            "card4 card5"
+            "card6 card6"
+            "card7 card8";
+    }
+
+    
+    .place-card img {
+        transition: transform 0.4s;
+    }
+
+    .place-card img:hover {
+        transform: scale(1.1);
+    }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "card1 card2 card3"
+            "card4 card4 card5"
+            "card6 card7 card8";
+    }
+}

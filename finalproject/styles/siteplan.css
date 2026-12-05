@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: 'Open Sans', Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header,
+footer {
+  padding: 1.5rem;
+  background: #0b1f3f;
+  color: #ffffff;
+  text-align: center;
+}
+
+header {
+  border-bottom: 5px solid #febe10;
+}
+
+header h1,
+h2,
+h3 {
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+header h1 {
+  color: #ffffff;
+}
+
+.brand-mark,
+.site-label {
+  color: #febe10;
+}
+
+.brand-mark {
+  margin: 0 auto;
+  font-weight: bold;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #febe10;
+}
+
+h2,
+h3,
+a {
+  color: #00529f;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.swatch {
+  padding: 12px;
+  border: 1px solid #888888;
+}
+
+.blue,
+.navy {
+  color: #ffffff;
+}
+
+.blue {
+  background: #00529f;
+}
+
+.navy {
+  background: #0b1f3f;
+}
+
+.gold {
+  background: #febe10;
+}
+
+.white {
+  background: #ffffff;
+}
+
+.wireframes h3 {
+  text-align: center;
+}
+
+.wireframe-guide {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px dashed #00529f;
+}
+
+.sketch-space {
+  padding: 15px;
+  border: 1px dashed #888888;
+  text-align: center;
+}
+
+footer {
+  border-top: 5px solid #febe10;
+}
