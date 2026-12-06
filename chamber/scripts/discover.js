@@ -9,7 +9,7 @@ places.forEach((place) => {
   card.innerHTML = `
     <h2>${place.name}</h2>
     <figure>
-      <img src="images/discover/${place.image}" alt="${place.name}" width="300" height="200" loading="lazy">
+      <img src="${place.image}" alt="${place.name}" width="300" height="200" loading="lazy">
     </figure>
     <address>${place.address}</address>
     <p>${place.description}</p>
