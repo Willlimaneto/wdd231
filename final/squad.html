@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squad | Madridista Hub</title>
+    <meta name="description" content="Meet the 2026-27 Real Madrid C.F. squad. Filter players by position, view details, and save your favorites.">
+    <meta name="author" content="Anderson Lima">
+    <meta property="og:title" content="Squad | Madridista Hub - Real Madrid C.F.">
+    <meta property="og:description" content="Meet the 2026-27 Real Madrid C.F. squad. Filter players by position, view details, and save your favorites.">
+    <meta property="og:image" content="https://willlimaneto.github.io/wdd231/final/images/madridista-hub-og.jpg">
+    <meta property="og:url" content="https://willlimaneto.github.io/wdd231/final/squad.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <script type="module" src="scripts/squad.mjs"></script>
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Madridista Hub logo" width="48" height="48">
+            <span>Madridista Hub</span>
+        </a>
+        <button type="button" id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-bar"></button>
+        <nav id="nav-bar" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="squad.html" aria-current="page">Squad</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Squad</h1>
+        <p class="lead">Meet the 2026-27 first-team players. Filter by position, open a player's details, and save your favorites on this device.</p>
+
+        <div class="controls" role="group" aria-label="Squad filters">
+            <label>Position
+                <select id="position-filter" name="position">
+                    <option value="all">All players</option>
+                    <option value="Goalkeeper">Goalkeepers</option>
+                    <option value="Defender">Defenders</option>
+                    <option value="Midfielder">Midfielders</option>
+                    <option value="Forward">Forwards</option>
+                </select>
+            </label>
+            <label class="checkbox-label">
+                <input type="checkbox" id="favorites-only" name="favorites-only">
+                Show favorites only
+            </label>
+        </div>
+
+        <p id="player-count" role="status"></p>
+        <div id="player-cards" class="card-grid"></div>
+
+        <dialog id="player-dialog" aria-labelledby="dialog-title">
+            <div class="modal-header">
+                <h2 id="dialog-title">Player details</h2>
+                <button type="button" id="close-dialog" class="close-button" aria-label="Close player details">X</button>
+            </div>
+            <dl id="dialog-details" class="details modal-body"></dl>
+        </dialog>
+    </main>
+    <footer>
+        <div>
+            <p class="bold">Madridista Hub</p>
+            <p>A fan information site about Real Madrid C.F.</p>
+            <p>Not affiliated with Real Madrid C.F.</p>
+        </div>
+        <ul>
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Project video</a></li>
+        </ul>
+        <div>
+            <p>WDD 231 Individual Project</p>
+            <p>Anderson Lima</p>
+            <p>&copy; <span id="year"></span> Madridista Hub</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | Madridista Hub</title>
+    <meta name="description" content="Thank you for joining the Madridista Hub newsletter. Review the details you submitted.">
+    <meta name="author" content="Anderson Lima">
+    <meta property="og:title" content="Thank You | Madridista Hub - Real Madrid C.F.">
+    <meta property="og:description" content="Thank you for joining the Madridista Hub newsletter. Review the details you submitted.">
+    <meta property="og:image" content="https://willlimaneto.github.io/wdd231/final/images/madridista-hub-og.jpg">
+    <meta property="og:url" content="https://willlimaneto.github.io/wdd231/final/thankyou.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <script type="module" src="scripts/thankyou.mjs"></script>
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Madridista Hub logo" width="48" height="48">
+            <span>Madridista Hub</span>
+        </a>
+        <button type="button" id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-bar"></button>
+        <nav id="nav-bar" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="squad.html">Squad</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Thank You</h1>
+        <p class="lead">Welcome to the Hub! Here is the information you sent us.</p>
+        <dl class="card details">
+            <dt>First Name</dt>
+            <dd id="first-name"></dd>
+            <dt>Last Name</dt>
+            <dd id="last-name"></dd>
+            <dt>Email</dt>
+            <dd id="email"></dd>
+            <dt>Favorite Player</dt>
+            <dd id="favorite"></dd>
+        </dl>
+        <p><a class="button" href="index.html">Back to the Home Page</a></p>
+    </main>
+    <footer>
+        <div>
+            <p class="bold">Madridista Hub</p>
+            <p>A fan information site about Real Madrid C.F.</p>
+            <p>Not affiliated with Real Madrid C.F.</p>
+        </div>
+        <ul>
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Project video</a></li>
+        </ul>
+        <div>
+            <p>WDD 231 Individual Project</p>
+            <p>Anderson Lima</p>
+            <p>&copy; <span id="year"></span> Madridista Hub</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[
+  { "competition": "La Liga", "date": "2026-12-13T20:00:00Z", "home": "Real Madrid", "away": "CA Osasuna", "where": "Home" },
+  { "competition": "Copa del Rey", "date": "2026-12-17T20:00:00Z", "home": "Real Ávila", "away": "Real Madrid", "where": "Away" },
+  { "competition": "La Liga", "date": "2026-12-20T20:00:00Z", "home": "Deportivo de La Coruña", "away": "Real Madrid", "where": "Away" },
+  { "competition": "La Liga", "date": "2027-01-03T15:15:00Z", "home": "Real Madrid", "away": "Getafe CF", "where": "Home" },
+  { "competition": "UEFA Champions League", "date": "2027-01-19T20:00:00Z", "home": "Real Madrid", "away": "LASK", "where": "Home" },
+  { "competition": "UEFA Champions League", "date": "2027-01-27T20:00:00Z", "home": "Shakhtar Donetsk", "away": "Real Madrid", "where": "Away" }
+]

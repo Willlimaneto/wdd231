@@ -1,0 +1,13 @@
+[
+  { "year": 1902, "title": "A club is born", "description": "Madrid Football Club is founded in Madrid on 6 March 1902.", "category": "club" },
+  { "year": 1920, "title": "A royal title", "description": "King Alfonso XIII grants the club the title \"Real\" (royal), and it becomes Real Madrid.", "category": "club" },
+  { "year": 1947, "title": "A new home", "description": "The new Chamartín stadium opens. It is later renamed the Santiago Bernabéu after the club president who led its construction.", "category": "club" },
+  { "year": 1956, "title": "First European Cup", "description": "Real Madrid beat Reims 4-3 in Paris to win the first European Cup, starting a run of five wins in a row.", "category": "trophy" },
+  { "year": 1960, "title": "Five in a row", "description": "A 7-3 win over Eintracht Frankfurt at Hampden Park completes five straight European Cups.", "category": "trophy" },
+  { "year": 1998, "title": "The Seventh", "description": "A 1-0 win over Juventus in Amsterdam brings the seventh European Cup after a 32-year wait.", "category": "trophy" },
+  { "year": 2002, "title": "Zidane's volley", "description": "Real Madrid beat Bayer Leverkusen 2-1 in Glasgow for the ninth European Cup, with a famous volley from Zinedine Zidane.", "category": "trophy" },
+  { "year": 2014, "title": "La Décima", "description": "A 4-1 extra-time win over Atlético Madrid in Lisbon delivers the tenth European Cup.", "category": "trophy" },
+  { "year": 2018, "title": "Three in a row", "description": "A 3-1 win over Liverpool in Kyiv completes three consecutive Champions League titles (2016, 2017 and 2018).", "category": "trophy" },
+  { "year": 2022, "title": "Number fourteen", "description": "A 1-0 win over Liverpool in Paris brings the club's fourteenth European Cup.", "category": "trophy" },
+  { "year": 2024, "title": "Number fifteen", "description": "A 2-0 win over Borussia Dortmund at Wembley makes it fifteen European Cups.", "category": "trophy" }
+]

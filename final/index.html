@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madridista Hub | Real Madrid C.F. Fan Site</title>
+    <meta name="description" content="Madridista Hub is a fan information site about Real Madrid C.F. with the next match, the current squad, and club history.">
+    <meta name="author" content="Anderson Lima">
+    <meta property="og:title" content="Madridista Hub | Real Madrid C.F. Fan Site">
+    <meta property="og:description" content="Madridista Hub is a fan information site about Real Madrid C.F. with the next match, the current squad, and club history.">
+    <meta property="og:image" content="https://willlimaneto.github.io/wdd231/final/images/madridista-hub-og.jpg">
+    <meta property="og:url" content="https://willlimaneto.github.io/wdd231/final/index.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <script type="module" src="scripts/home.mjs"></script>
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Madridista Hub logo" width="48" height="48">
+            <span>Madridista Hub</span>
+        </a>
+        <button type="button" id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-bar"></button>
+        <nav id="nav-bar" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="squad.html">Squad</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Madridista Hub</h1>
+                <p class="lead">One place for Real Madrid C.F. fans to follow the next match, meet the current squad, and explore the history of the club.</p>
+                <a class="button" href="squad.html">Meet the Squad</a>
+            </div>
+            <img src="images/pitch.jpg" alt="Illustration of a football pitch in blue and white with a gold centre circle" width="960" height="600" fetchpriority="high">
+        </section>
+
+        <section aria-labelledby="match-title">
+            <h2 id="match-title">Next Match</h2>
+            <div class="match-grid">
+                <article id="next-match-card" class="card match-card">
+                    <p>Loading the next match...</p>
+                </article>
+                <div class="card">
+                    <h3>Coming Up After That</h3>
+                    <ul id="upcoming-list" class="fixture-list"></ul>
+                    <p class="note">Times are shown in your local time zone and can change. Check the official club website for confirmed fixtures.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="two-columns">
+            <section aria-labelledby="about-title">
+                <h2 id="about-title">The Club at a Glance</h2>
+                <dl class="card details">
+                    <dt>Founded</dt>
+                    <dd>1902</dd>
+                    <dt>City</dt>
+                    <dd>Madrid, Spain</dd>
+                    <dt>Stadium</dt>
+                    <dd>Santiago Bernabéu</dd>
+                    <dt>Nickname</dt>
+                    <dd>Los Blancos</dd>
+                    <dt>Head coach</dt>
+                    <dd>José Mourinho</dd>
+                </dl>
+            </section>
+
+            <section aria-labelledby="join-title">
+                <h2 id="join-title">Join the Hub</h2>
+                <form class="card join-form" action="thankyou.html" method="get">
+                    <label>First Name
+                        <input type="text" name="firstName" id="firstName" title="Enter your first name" autocomplete="given-name" required>
+                    </label>
+                    <label>Last Name
+                        <input type="text" name="lastName" id="lastName" title="Enter your last name" autocomplete="family-name" required>
+                    </label>
+                    <label>Email
+                        <input type="email" name="email" id="email" title="Enter your email address" placeholder="name@example.com" autocomplete="email" required>
+                    </label>
+                    <label>Favorite Player
+                        <select name="favorite" id="favorite" title="Choose your favorite player" autocomplete="off">
+                            <option value="">No favorite yet</option>
+                        </select>
+                    </label>
+                    <button type="submit" class="button">Join the Hub</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <p class="bold">Madridista Hub</p>
+            <p>A fan information site about Real Madrid C.F.</p>
+            <p>Not affiliated with Real Madrid C.F.</p>
+        </div>
+        <ul>
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Project video</a></li>
+        </ul>
+        <div>
+            <p>WDD 231 Individual Project</p>
+            <p>Anderson Lima</p>
+            <p>&copy; <span id="year"></span> Madridista Hub</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

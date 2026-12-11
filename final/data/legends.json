@@ -1,0 +1,12 @@
+[
+  { "name": "Alfredo Di Stéfano", "country": "Argentina / Spain", "position": "Forward", "from": 1953, "to": 1964, "knownFor": "Led the team that won the first five European Cups and scored in every one of those finals." },
+  { "name": "Ferenc Puskás", "country": "Hungary", "position": "Forward", "from": 1958, "to": 1966, "knownFor": "Scored four goals in the 1960 European Cup final against Eintracht Frankfurt." },
+  { "name": "Francisco Gento", "country": "Spain", "position": "Winger", "from": 1953, "to": 1971, "knownFor": "The only player to win six European Cups, all of them with Real Madrid." },
+  { "name": "Raúl", "country": "Spain", "position": "Forward", "from": 1994, "to": 2010, "knownFor": "Club captain and icon who won three European Cups as a player." },
+  { "name": "Iker Casillas", "country": "Spain", "position": "Goalkeeper", "from": 1999, "to": 2015, "knownFor": "Captain of the team that won La Décima in 2014." },
+  { "name": "Zinedine Zidane", "country": "France", "position": "Midfielder", "from": 2001, "to": 2006, "knownFor": "Scored the famous volley in the 2002 final, then coached the club to three straight Champions League titles." },
+  { "name": "Sergio Ramos", "country": "Spain", "position": "Defender", "from": 2005, "to": 2021, "knownFor": "Captain who scored a late equaliser in the 2014 Champions League final." },
+  { "name": "Cristiano Ronaldo", "country": "Portugal", "position": "Forward", "from": 2009, "to": 2018, "knownFor": "The club's all-time top scorer and a four-time Champions League winner with Real Madrid." },
+  { "name": "Karim Benzema", "country": "France", "position": "Forward", "from": 2009, "to": 2023, "knownFor": "Won the Ballon d'Or in 2022 and five Champions League titles with the club." },
+  { "name": "Luka Modrić", "country": "Croatia", "position": "Midfielder", "from": 2012, "to": 2025, "knownFor": "Won the Ballon d'Or in 2018 and six Champions League titles with the club." }
+]
